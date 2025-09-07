@@ -1,0 +1,13 @@
+Here is the categorized grocery list:
+
+Fruits: Apples, Bananas, Orange Juice, Strawberries
+
+Vegetables: Carrots, Broccoli, Bell Peppers, Onions, Spinach, Tomatoes, Mushrooms, Potatoes, Garlic
+
+Dairy: Milk, Yogurt, Cheese, Butter, Eggs
+
+Meats: Chicken Breast, Ground Beef, Salmon, Shrimp, Sausages
+
+Grains: Bread, Pasta, Rice, Cereal, Oatmeal, Flour, Granola Bars
+
+Other: Almonds, Coffee, Tea, Sugar, Peanut Butter, Jam, Olive Oil, Honey, Chocolate, Ice Cream, Soda, Chips, Toilet Paper, Paper Towels, Dish Soap, Laundry Detergent, Shampoo, Toothpaste
